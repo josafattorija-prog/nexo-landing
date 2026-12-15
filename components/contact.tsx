@@ -4,6 +4,7 @@ import { useState, useTransition, useRef } from "react";
 import { sendContact, type ContactState } from "@/app/actions/contact";
 import { Reveal, Glyph } from "./atoms";
 import { Brand } from "@/components/brand";
+import { BUSINESS } from "@/lib/business";
 
 export default function Contact() {
   const [state, setState] = useState<ContactState>({ status: "idle" });
@@ -134,9 +135,9 @@ export default function Contact() {
                 Respuesta en minutos. Nuestro equipo está disponible de lunes a viernes
                 de 9:00 a 19:00 CST.
               </p>
-              <a href="https://wa.me/5212213672612" className="wa-link" target="_blank" rel="noopener noreferrer">
+              <a href={BUSINESS.salesWhatsappHref} className="wa-link" target="_blank" rel="noopener noreferrer">
                 <Glyph name="whats" size={18} />
-                +52 221 367 2612
+                {BUSINESS.salesPhone}
               </a>
               <div className="wa-email">
                 <Glyph name="mail" size={16} />

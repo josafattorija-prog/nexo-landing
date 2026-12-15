@@ -32,7 +32,7 @@ export default function PreciosPage() {
           <Reveal delay={80}>
             <p style={{ marginTop: 14, fontSize: 13, color: "var(--muted)" }}>
               ¿Tienes dudas sobre qué plan elegir?{" "}
-              <a href={BUSINESS.whatsappHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)" }}>Hablar con ventas →</a>
+              <a href={BUSINESS.salesWhatsappHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--accent)" }}>Hablar con ventas →</a>
             </p>
           </Reveal>
         </div>
